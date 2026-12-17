@@ -1,7 +1,5 @@
 # Iteration 1: Ladder-logic Sorting Cell in the Terminal
 
-[← Back to the overview](../README.md) · Next: [Iteration 2, simple 3D cell →](02-simple-3d.md)
-
 The starting point is a PLC running ladder logic, written in pure Python with
 no dependencies, that controls a small sorting cell. A conveyor carries red,
 blue and green parts. A pick-and-place gripper takes **red parts to bin A** and
