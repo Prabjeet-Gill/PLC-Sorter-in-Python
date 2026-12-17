@@ -6,7 +6,7 @@ blue and green parts. A pick-and-place gripper takes **red parts to bin A** and
 **blue parts to bin B**. Green parts ride off the end of the belt into
 **REJECT**. The cell is drawn as a live animation in the terminal.
 
-![Live terminal animation](../images/terminal_live.png)
+![Live terminal animation](images/terminal_live.png)
 
 ## Run it
 
@@ -44,7 +44,7 @@ Every PLC scan (10 ms by default) does what a real PLC does:
 Running `python main.py --ladder` prints the program like this, with live
 power flow in green:
 
-![Ladder listing with live states](../images/terminal_ladder.png)
+![Ladder listing with live states](images/terminal_ladder.png)
 
 ### The program (`program.py`)
 
